@@ -45,6 +45,7 @@ The trainee must be able to set up the machine correctly without assistance or p
 * During cutting the drill is exposed and the machine should not be touched.
 * The cutting can produce sharp copper shavings and in rare circumstances they will not be all vacuumed up.
 * Cutting always produces a non-zero amount of silica particles. The extractor ensures safe levels in the surrounding air, but the cut materials should always be handled using latex gloves until cleaned.
+* The extractor's speed controller naturally gets quite hot and thus heats up the enclosure.
 
 ### Starting the machine
 * Turn the mill on using the power switch
@@ -52,6 +53,7 @@ The trainee must be able to set up the machine correctly without assistance or p
 * Refer to wiki or manual for connection, usage and control
 
 ### Running
+* The extractor has a default position, make sure to leave it there and only adjust when necessary.
 * Start the job wizard from the software.
 * set up your work area, ensuring the head will not run into the holding tape.
 * Remove/Attach end bits when prompted.
